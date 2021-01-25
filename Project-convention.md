@@ -14,7 +14,7 @@ Branch naming: Branch naming in kebab-case
 MR naming: First word with uppercase letter. The first word should indicate what the merge request is doing and should be a verb.
 
 For example:
-`+ Delete some trash-files - right `
-`- component-number-five done - wrong.`
+> `+ Delete some trash-files - right `
+> `- component-number-five done - wrong.`
 
 Commit naming: with lowercase letter in kebab-case
