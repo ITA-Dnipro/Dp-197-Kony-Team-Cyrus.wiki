@@ -4,6 +4,7 @@ Disign requirements:
 * input color - #38365b
 * active input color -  #09424e
 * button color - #5265eb
+* active element border color - #05d0ce
 
 Code requirements:
 * Element name - with camelCase, first word is type element (exemple btnSearch, frmRegistration) 
