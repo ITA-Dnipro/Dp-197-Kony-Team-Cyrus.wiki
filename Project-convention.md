@@ -2,7 +2,6 @@ Disign requirements:
 * background- #171430
 * light background- #222045
 * input color - #38365b
-* active input color -  #09424e
 * button color - #5265eb
 * active element border color - #05d0ce
 
